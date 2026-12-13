@@ -1,0 +1,22 @@
+# Secrets (never commit)
+.env
+credentials.json
+client_secret*.json
+token.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local output
+*.log
+.gradio/
